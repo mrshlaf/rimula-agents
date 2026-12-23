@@ -14,6 +14,10 @@ Built in 24 hours by team **Codingbang** at **UI Hackathon Incubate 2026** (PT P
 
 ![Define the brief, review candidates, approve, test and learn](docs/screenshots/demo-flow.png)
 
+This is a fork of [David Alexander's Rimula Agents repository](https://github.com/davidalexander24/rimula-agents). I worked on the Designer model, Virtual Lab simulator, and evaluation. The team also built the regulatory and evidence checks, formulator dashboard, and local LLM orchestration.
+
+The simulator used 62?78% fewer batches than random search. A separate evaluation of 306 published liposome formulations took a median of 2.5 batches, compared with 6 for random search.
+
 ## How it works
 
 ```
